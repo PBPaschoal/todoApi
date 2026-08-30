@@ -1,29 +1,37 @@
 {
   "format": 1,
   "restore": {
-    "/home/paulo.paschoal/projetos/TodoApi/TodoApi.csproj": {}
+    "C:\\Users\\Bruno Paschoal\\Documents\\PBPaschoal\\Dev\\todoApi\\TodoApi.csproj": {}
   },
   "projects": {
-    "/home/paulo.paschoal/projetos/TodoApi/TodoApi.csproj": {
+    "C:\\Users\\Bruno Paschoal\\Documents\\PBPaschoal\\Dev\\todoApi\\TodoApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/paulo.paschoal/projetos/TodoApi/TodoApi.csproj",
+        "projectUniqueName": "C:\\Users\\Bruno Paschoal\\Documents\\PBPaschoal\\Dev\\todoApi\\TodoApi.csproj",
         "projectName": "TodoApi",
-        "projectPath": "/home/paulo.paschoal/projetos/TodoApi/TodoApi.csproj",
-        "packagesPath": "/home/paulo.paschoal/.nuget/packages/",
-        "outputPath": "/home/paulo.paschoal/projetos/TodoApi/obj/",
+        "projectPath": "C:\\Users\\Bruno Paschoal\\Documents\\PBPaschoal\\Dev\\todoApi\\TodoApi.csproj",
+        "packagesPath": "C:\\Users\\Bruno Paschoal\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Bruno Paschoal\\Documents\\PBPaschoal\\Dev\\todoApi\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/home/paulo.paschoal/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\Bruno Paschoal\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
           "net8.0": {
+            "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {}
           }
@@ -32,10 +40,17 @@
           "warnAsError": [
             "NU1605"
           ]
-        }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "dependencies": {
             "Microsoft.EntityFrameworkCore.Design": {
@@ -72,7 +87,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.130/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.400/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
